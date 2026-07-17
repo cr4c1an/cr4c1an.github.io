@@ -1,12 +1,12 @@
 name: "杨淏翔"
-nickname: "淏翔"
+nickname: "cr4c1an"
 greeting: "你好，我是"
 image: "images/author/avatar.jpg"
 contactInfo:
-  email: "cr4c1an@outlook.com"
+  email: "yanghx36@mail2.sysu.edu.cn"
   github: cr4c1an
 
 summary:
-  - 研究员 / 工程师
-  - 开源贡献者
-  - 终身学习者
+  - 高性能计算学习者
+  - 计算机体系结构学习者
+  - AI Infra 学习者

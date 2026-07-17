@@ -6,7 +6,6 @@ section:
   showOnNavbar: true
   template: sections/about.html
 
-designation: 研究员 / 工程师
 
 summary: '你好！我是杨淏翔。我热爱技术与创新，也对人文社科领域充满兴趣。目前我正专注着学习与研究高性能计算、计算机体系结构，尤其对 AI Infra 报有浓厚兴趣。'
 

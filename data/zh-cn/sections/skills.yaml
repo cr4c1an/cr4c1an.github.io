@@ -1,9 +1,9 @@
 section:
   name: 技能
   id: skills
-  enable: true
+  enable: false
   weight: 2
-  showOnNavbar: true
+  showOnNavbar: false
   filter: true
 
 buttons:

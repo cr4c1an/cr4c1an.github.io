@@ -1,12 +1,12 @@
 name: "YANG Haoxiang"
-nickname: "Haoxiang"
+nickname: "cr4c1an"
 greeting: "Hi, I am"
 image: "images/author/avatar.jpg"
 contactInfo:
-  email: "cr4c1an@outlook.com"
+  email: "yanghx36@mail2.sysu.edu.cn"
   github: cr4c1an
 
 summary:
-  - Researcher & Engineer
-  - Open Source Contributor
-  - Lifelong Learner
+  - High Performance Computing Learner
+  - Computing Architecture Learner
+  - AI Infra Learner

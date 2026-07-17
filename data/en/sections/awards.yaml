@@ -1,0 +1,17 @@
+section:
+  name: Awards & Honors
+  id: awards
+  enable: false
+  weight: 4.5
+  showOnNavbar: true
+  template: sections/accomplishments.html
+
+accomplishments:
+# Add your awards here. Example:
+# - name: First-Class Scholarship
+#   timeline: "Sep 2023 - Jul 2024"
+#   organization:
+#     name: University Name
+#     url: https://www.example.com
+#   courseOverview: Top 5% of the class, ranked 3rd in comprehensive evaluation.
+#   certificateURL: "https://example.com"

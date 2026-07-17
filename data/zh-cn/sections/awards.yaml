@@ -1,0 +1,17 @@
+section:
+  name: 获奖与荣誉
+  id: awards
+  enable: false
+  weight: 4.5
+  showOnNavbar: true
+  template: sections/accomplishments.html
+
+accomplishments:
+# 在此添加获奖，示例：
+# - name: 一等奖学金
+#   timeline: "2023年9月 - 2024年7月"
+#   organization:
+#     name: 某某大学
+#     url: https://www.example.com
+#   courseOverview: 年级前 5%，综合测评排名第 3。
+#   certificateURL: "https://example.com"

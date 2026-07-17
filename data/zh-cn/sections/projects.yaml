@@ -1,15 +1,76 @@
 section:
-  name: 项目
+  name: 竞赛与项目经历
   id: projects
-  enable: false
+  enable: true
   weight: 5
   showOnNavbar: true
   template: sections/projects.html
 
 projects:
-# 在此添加项目，示例：
-# - name: 项目名称
-#   role: 贡献者
-#   timeline: 2022年1月 - 至今
-#   url: "https://github.com/username/project"
-#   summary: 项目简介。
+# 所有比赛项目都放这里，有奖的用 🏆 标出来，没奖的也不突兀
+#
+# 字段说明：
+#   name:     项目/比赛名称
+#   role:     你的角色
+#   timeline: 时间
+#   url:      项目链接（GitHub / 比赛官网）
+#   summary:  简介。有奖就写 🏆 XXX奖，支持 Markdown
+#   tags:     技术标签（可选）
+#
+# 示例：
+# - name: HPC创新大赛
+#   role: 队长
+#   timeline: 2024年3月 - 2024年6月
+#   url: "https://github.com/cr4c1an/project"
+#   summary: 🏆 **一等奖**（1/120）。基于 MPI+CUDA 实现大规模分子动力学模拟，在 64 节点集群上达到 85% 并行效率。
+#   tags: ["HPC", "CUDA", "MPI"]
+#
+# - name: ASC Student Supercomputer Challenge
+#   role: 队员
+#   timeline: 2024年1月 - 2024年3月
+#   summary: 参与 XXX 赛题，负责 YYY 模块的优化，最终成绩排名前 30%。
+#   tags: ["HPC", "Benchmark"]
+
+- name: ISC 26 SCC 国际超级计算大会学生集群竞赛（线下）
+  role: 队员，主要负责 OpenFOAM 赛题，参与 llama.cpp 赛题
+  timeline: 2026 年 2 月 - 2026 年 6 月
+  url: "https://www.hpcadvisorycouncil.com/events/student-cluster-competition/"
+  summary: 🏆 **总成绩第六**. （在同样功率的限制下，使用 Ampere 显卡组成的集群打败了四支使用 Hopper 显卡的团队）\n 通过 1. 利用 nccl 重写部分 MPI 并细致调优，为 `cudaManagedMemory` 实现了跨卡异步通信 2. kernel fusion 3. 削减冗余计算 等方式，在 A800 * 16 的集群上实现 1.48x 加速，相比 CPU 版 OpenFOAM 快数倍。\n 在 llama.cpp 上实现了数据并行。
+  tags: ["CUDA", "NCCL", "MPI", "CFD", "AI Infra"]
+
+- name: GDCPC 25 广东省大学生程序设计竞赛
+  role: 队员
+  timeline: 2025 年 6 月 2 日
+  summary: 🏆 **银奖**.
+  tags: ["XCPC"]
+
+- name: 2026 全国大学生计算机系统能力大赛-智能计算创新设计赛（先导杯）
+  role: 队员
+  timeline: 2026 年 6 月 20 日 - 2026 年 7 月 15 日（因为时间冲突，实际从 7 月 10 日才开始打）
+  url: "https://pra.educg.net/#/index?TYPE=26_Pra"
+  summary: 第 28 名没进决赛。在单张曙光 DCU 上优化 Qwen3.5 的单并发的吞吐。利用多种手段优化，相比 baseline，平均各档吞吐提升 1.93x。
+  tags: ["GuoChan", "DCU", "ROCm", "AI Infra"]
+
+- name: 2026 华为 ICT 挑战赛
+  role: 观摩队员
+  timeline: 2026 年 4 月 14 日 - 2026 年 4 月 19 日
+  summary: 作为观摩队员参加，学习了某先进国产架构下的 FFTW 优化。
+  tags: ["GuoChan", "ARM", "SME"]
+
+- name: 2025 MCC 海洋计算挑战赛（并行科技主办）
+  role: 队员
+  timeline: 2025 年 5 月 - 2025 年 7 月
+  url: "https://mp.weixin.qq.com/s/_N5TST9aRpuzRDGlnbO9kw"
+  summary: 🏆 **决赛成绩第三**. 在国产 ARM 众核集群上优化 CESM 软件。在国产 ARM 众核集群上运行预测海洋叶绿素的 ML 模型。
+  tags: ["GuoChan", "ARM"]
+
+- name: Turbofold
+  role: 贡献者
+  summary: Turbofold 是一种高效的在分布式的集群上运行 Alphafold3 推理的方案。我主要贡献了其 Diffusion Module 的仿序列并行方案设计，也参与了高效的 Allgather 和 Alltoall 通信的设计。\n 前者是指，在 AF3 的一条蛋白质序列上做 attention 等操作时可以像 LLM 推理那样做一个类似于序列并行的方案，可以有助于长序列、低采样（类似于 LLM 里的并发）时的推理。工作没有发布。
+  tags: ["GuoChan", "MPI", "AI Infra", "AI4S", "UNR"]
+
+- name: NOIP 2021 全国青少年信息学奥林匹克联赛、NOI-WC 22 全国青少年信息学奥林匹克竞赛冬令营
+  role: 选手
+  timeline: 
+  summary: 🏆 **NOIP 2021 省一等奖**、**WC 2022 银奖**
+  tags: ["XCPC"]

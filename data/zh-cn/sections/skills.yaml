@@ -1,0 +1,38 @@
+section:
+  name: 技能
+  id: skills
+  enable: true
+  weight: 2
+  showOnNavbar: true
+  filter: true
+
+buttons:
+- name: 全部
+  filter: "all"
+- name: 语言
+  filter: "language"
+- name: 工具
+  filter: "tool"
+
+skills:
+- name: Python
+  icon: "fab fa-python"
+  summary: "主要研究与开发语言。"
+  categories: ["language"]
+  url: "https://www.python.org/"
+
+- name: C/C++
+  icon: "fas fa-code"
+  summary: "用于高性能计算与系统编程。"
+  categories: ["language"]
+
+- name: Git
+  icon: "fab fa-git-alt"
+  summary: "版本控制与团队协作。"
+  categories: ["tool"]
+  url: "https://git-scm.com/"
+
+- name: Linux
+  icon: "fab fa-linux"
+  summary: "日常开发环境与系统管理。"
+  categories: ["tool"]

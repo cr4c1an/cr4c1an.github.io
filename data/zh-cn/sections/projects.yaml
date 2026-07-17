@@ -1,0 +1,15 @@
+section:
+  name: 项目
+  id: projects
+  enable: false
+  weight: 5
+  showOnNavbar: true
+  template: sections/projects.html
+
+projects:
+# 在此添加项目，示例：
+# - name: 项目名称
+#   role: 贡献者
+#   timeline: 2022年1月 - 至今
+#   url: "https://github.com/username/project"
+#   summary: 项目简介。

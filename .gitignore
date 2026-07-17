@@ -1,0 +1,15 @@
+# Hugo
+/public/
+/resources/
+.hugo_build.lock
+
+# npm
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

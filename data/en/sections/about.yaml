@@ -1,0 +1,24 @@
+section:
+  name: About
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+
+designation: Researcher & Engineer
+
+summary: 'Welcome to my personal website. I am passionate about technology, research, and building things that matter.'
+
+socialLinks:
+- name: Email
+  icon: "fas fa-envelope"
+  url: "mailto:cr4c1an@outlook.com"
+
+- name: Github
+  icon: "fab fa-github"
+  url: "https://github.com/cr4c1an"
+
+resourceLinks:
+- title: "My Resume"
+  url: "files/resume.pdf"

@@ -1,0 +1,24 @@
+section:
+  name: 关于
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+
+designation: 研究员 / 工程师
+
+summary: '欢迎来到我的个人主页。我热爱技术、研究，致力于创造有价值的事物。'
+
+socialLinks:
+- name: Email
+  icon: "fas fa-envelope"
+  url: "mailto:cr4c1an@outlook.com"
+
+- name: Github
+  icon: "fab fa-github"
+  url: "https://github.com/cr4c1an"
+
+resourceLinks:
+- title: "我的简历"
+  url: "files/resume.pdf"

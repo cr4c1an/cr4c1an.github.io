@@ -1,0 +1,15 @@
+section:
+  name: Projects
+  id: projects
+  enable: false
+  weight: 5
+  showOnNavbar: true
+  template: sections/projects.html
+
+projects:
+# Add your projects here. Example:
+# - name: Project Name
+#   role: Contributor
+#   timeline: Jan 2022 - Present
+#   url: "https://github.com/username/project"
+#   summary: Brief description of the project.

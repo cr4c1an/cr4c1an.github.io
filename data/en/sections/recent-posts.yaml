@@ -1,0 +1,7 @@
+section:
+  name: Recent Posts
+  id: recent-posts
+  enable: true
+  weight: 6
+  showOnNavbar: false
+  numPosts: 3

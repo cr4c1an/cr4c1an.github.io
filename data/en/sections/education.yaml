@@ -1,0 +1,20 @@
+section:
+  name: Education
+  id: education
+  template: sections/education.html
+  enable: false
+  weight: 4
+  showOnNavbar: true
+
+degrees:
+# Add your education here. Example:
+# - name: Ph.D. in Computer Science
+#   icon: fa-microscope
+#   timeframe: 2018-2022
+#   institution:
+#     name: University Name
+#     url: "#"
+#   grade:
+#     scale: GPA
+#     achieved: 3.8
+#     outOf: 4.0

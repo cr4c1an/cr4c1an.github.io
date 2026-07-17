@@ -1,0 +1,21 @@
+section:
+  name: 经历
+  id: experiences
+  enable: false
+  weight: 3
+  showOnNavbar: true
+
+experiences:
+# 在此添加经历，示例：
+# - company:
+#     name: 公司名称
+#     url: "https://www.example.com"
+#     location: 城市, 国家
+#     overview: 公司简介。
+#   positions:
+#   - designation: 职位
+#     start: 2020年1月
+#     end: 2022年12月
+#     responsibilities:
+#     - 职责一
+#     - 职责二

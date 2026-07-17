@@ -1,0 +1,21 @@
+section:
+  name: Experiences
+  id: experiences
+  enable: false
+  weight: 3
+  showOnNavbar: true
+
+experiences:
+# Add your experiences here. Example:
+# - company:
+#     name: Company Name
+#     url: "https://www.example.com"
+#     location: City, Country
+#     overview: Brief description of the company.
+#   positions:
+#   - designation: Your Role
+#     start: Jan 2020
+#     end: Dec 2022
+#     responsibilities:
+#     - Responsibility 1
+#     - Responsibility 2

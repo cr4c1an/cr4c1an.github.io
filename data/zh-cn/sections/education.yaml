@@ -1,0 +1,20 @@
+section:
+  name: 教育
+  id: education
+  template: sections/education.html
+  enable: false
+  weight: 4
+  showOnNavbar: true
+
+degrees:
+# 在此添加教育经历，示例：
+# - name: 计算机科学博士
+#   icon: fa-microscope
+#   timeframe: 2018-2022
+#   institution:
+#     name: 大学名称
+#     url: "#"
+#   grade:
+#     scale: GPA
+#     achieved: 3.8
+#     outOf: 4.0

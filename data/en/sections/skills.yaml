@@ -1,0 +1,38 @@
+section:
+  name: Skills
+  id: skills
+  enable: true
+  weight: 2
+  showOnNavbar: true
+  filter: true
+
+buttons:
+- name: All
+  filter: "all"
+- name: Language
+  filter: "language"
+- name: Tool
+  filter: "tool"
+
+skills:
+- name: Python
+  icon: "fab fa-python"
+  summary: "Primary language for research and development."
+  categories: ["language"]
+  url: "https://www.python.org/"
+
+- name: C/C++
+  icon: "fas fa-code"
+  summary: "Used for high-performance computing and systems programming."
+  categories: ["language"]
+
+- name: Git
+  icon: "fab fa-git-alt"
+  summary: "Version control and collaboration."
+  categories: ["tool"]
+  url: "https://git-scm.com/"
+
+- name: Linux
+  icon: "fab fa-linux"
+  summary: "Daily development environment and system administration."
+  categories: ["tool"]

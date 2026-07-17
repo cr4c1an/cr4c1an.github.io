@@ -1,15 +1,76 @@
 section:
-  name: Projects
+  name: Competitions & Projects
   id: projects
-  enable: false
+  enable: true
   weight: 5
   showOnNavbar: true
   template: sections/projects.html
 
 projects:
-# Add your projects here. Example:
-# - name: Project Name
-#   role: Contributor
-#   timeline: Jan 2022 - Present
-#   url: "https://github.com/username/project"
-#   summary: Brief description of the project.
+  # All competition/project entries go here. Use 🏆 for awarded ones; non-awarded ones are also fine.
+  #
+  # Field descriptions:
+  #   name:     Project/competition name
+  #   role:     Your role
+  #   timeline: Time period
+  #   url:      Project link (GitHub / competition website)
+  #   summary:  Brief description. For awarded items, write 🏆 XXX award; supports Markdown.
+  #   tags:     Technical tags (optional)
+  #
+  # Example:
+  # - name: HPC Innovation Competition
+  #   role: Team leader
+  #   timeline: March 2024 - June 2024
+  #   url: "https://github.com/cr4c1an/project"
+  #   summary: 🏆 **First Prize** (1/120). Implemented large-scale molecular dynamics simulations based on MPI+CUDA, achieving 85% parallel efficiency on a 64-node cluster.
+  #   tags: ["HPC", "CUDA", "MPI"]
+  #
+  # - name: ASC Student Supercomputer Challenge
+  #   role: Team member
+  #   timeline: January 2024 - March 2024
+  #   summary: Participated in the XXX challenge, responsible for optimizing the YYY module, final ranking in the top 30%.
+  #   tags: ["HPC", "Benchmark"]
+
+  - name: ISC 26 SCC International Supercomputing Conference Student Cluster Competition (In-person)
+    role: Team member, primarily responsible for the OpenFOAM challenge, also participated in the llama.cpp challenge
+    timeline: February 2026 - June 2026
+    url: "https://www.hpcadvisorycouncil.com/events/student-cluster-competition/"
+    summary: 🏆 **6th place overall**. \n By 1. rewriting part of MPI with NCCL and fine-tuning to achieve cross-GPU asynchronous communication for `cudaManagedMemory`; 2. kernel fusion; 3. reducing redundant computations, we achieved a 1.48x speedup on a cluster of 16×A800, which is several times faster than the CPU-only OpenFOAM.\n Implemented data parallelism for llama.cpp.
+    tags: ["CUDA", "NCCL", "MPI", "CFD", "AI Infra"]
+
+  - name: GDCPC 25 Guangdong Collegiate Programming Contest
+    role: Team member
+    timeline: June 2, 2025
+    summary: 🏆 **Silver Award**.
+    tags: ["XCPC"]
+
+  - name: 2026 National College Students Computer System Capability Competition - Intelligent Computing Innovation Design (XianDao Cup)
+    role: Team member
+    timeline: June 20, 2026 - July 15, 2026 (I actually started on July 10 due to schedule conflict)
+    url: "https://pra.educg.net/#/index?TYPE=26_Pra"
+    summary: Ranked 28th, did not advance to the finals. Optimized the single‑concurrency throughput of Qwen3.5 on a single Sugon DCU(A AMD's GPU-like compute card). Using various optimization techniques, achieved an average 1.93x throughput improvement across different batch sizes compared to the baseline.
+    tags: ["GuoChan", "DCU", "ROCm", "AI Infra"]
+
+  - name: 2026 Huawei ICT Challenge
+    role: Observer team member
+    timeline: April 14, 2026 - April 19, 2026
+    summary: Participated as an observer and learned about FFTW optimization on an advanced domestic(in China) architecture.
+    tags: ["GuoChan", "ARM", "SME"]
+
+  - name: 2025 MCC Marine Computing Challenge (hosted by Paratera Tech)
+    role: Team member
+    timeline: May 2025 - July 2025
+    url: "https://mp.weixin.qq.com/s/_N5TST9aRpuzRDGlnbO9kw"
+    summary: 🏆 **3rd place in the finals**. Optimized the CESM software on a domestic(in China) ARM many‑core cluster. Ran ML models for predicting marine chlorophyll on the same cluster.
+    tags: ["GuoChan", "ARM"]
+
+  - name: Turbofold
+    role: Contributor
+    summary: Turbofold is an efficient solution for running Alphafold3 inference on distributed clusters. My main contribution was the design of a sequence‑parallel‑like scheme for the Diffusion Module, and I also participated in the design of efficient Allgather and Alltoall communication.\n The former refers to applying a sequence‑parallel approach to operations like attention on a protein sequence in AF3, similar to LLM inference, which helps with long sequences and low sampling (similar to concurrency in LLMs). The work has not been published.
+    tags: ["GuoChan", "MPI", "AI Infra", "AI4S", "UNR"]
+
+  - name: NOIP 2021 National Olympiad in Informatics in Provinces, NOI‑WC 22 National Olympiad in Informatics Winter Camp
+    role: Contestant
+    timeline: 
+    summary: 🏆 **NOIP 2021 Provincial First Prize**, **WC 2022 Silver Award**
+    tags: ["XCPC"]

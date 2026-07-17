@@ -8,17 +8,17 @@ section:
 
 designation: 研究员 / 工程师
 
-summary: '欢迎来到我的个人主页。我热爱技术、研究，致力于创造有价值的事物。'
+summary: '你好！我是杨淏翔。我热爱技术与创新，也对人文社科领域充满兴趣。目前我正专注着学习与研究高性能计算、计算机体系结构，尤其对 AI Infra 报有浓厚兴趣。'
 
 socialLinks:
 - name: Email
   icon: "fas fa-envelope"
-  url: "mailto:cr4c1an@outlook.com"
+  url: "mailto:yanghx36@mail2.sysu.edu.cn"
 
 - name: Github
   icon: "fab fa-github"
   url: "https://github.com/cr4c1an"
 
 resourceLinks:
-- title: "我的简历"
+- title: "我的简历（暂不可用）"
   url: "files/resume.pdf"

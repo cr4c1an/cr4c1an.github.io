@@ -8,17 +8,17 @@ section:
 
 designation: Researcher & Engineer
 
-summary: 'Welcome to my personal website. I am passionate about technology, research, and building things that matter.'
+summary: 'Hello! I am Yang Haoxiang (prounce: "Young-How-Hsiang" or "Yung-Ho-Cheung"). I am passionate about technology and innovation. Currently, I am focusing on learning and researching high-performance computing and computer architecture, particularly interested in AI Infrastructure.'
 
 socialLinks:
 - name: Email
   icon: "fas fa-envelope"
-  url: "mailto:cr4c1an@outlook.com"
+  url: "mailto:yanghx36@gmail.com"
 
 - name: Github
   icon: "fab fa-github"
   url: "https://github.com/cr4c1an"
 
 resourceLinks:
-- title: "My Resume"
+- title: "My Resume(Not available so far)"
   url: "files/resume.pdf"

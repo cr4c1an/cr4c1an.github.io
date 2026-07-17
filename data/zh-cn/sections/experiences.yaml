@@ -1,7 +1,7 @@
 section:
   name: 经历
   id: experiences
-  enable: false
+  enable: true
   weight: 3
   showOnNavbar: true
 
@@ -19,3 +19,16 @@ experiences:
 #     responsibilities:
 #     - 职责一
 #     - 职责二
+
+- company:
+    name: 中山大学计算机学院
+    url: "https://cse.sysu.edu.cn/"
+    location: 广州, 广东
+    overview: 中山大学计算机学院简介。
+  positions:
+  - designation: 本科生
+    start: 2024 年 9 月
+    end: 2028 年 6 月
+    responsibilities:
+    - 中山大学超算队（https://scc.sysu.tech/）成员
+    - 旁听 MLSysU 课题组组会（https://github.com/MLSysU）

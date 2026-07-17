@@ -1,7 +1,7 @@
 section:
   name: Experiences
   id: experiences
-  enable: false
+  enable: true
   weight: 3
   showOnNavbar: true
 
@@ -19,3 +19,16 @@ experiences:
 #     responsibilities:
 #     - Responsibility 1
 #     - Responsibility 2
+
+- company:
+    name: School of Computer Science and Engineering, Sun Yat-sen University
+    url: "https://cse.sysu.edu.cn"
+    location: Guangzhou, Guangdong (Canton), China
+    overview: Introduction to the School
+  positions:
+  - designation: Undergraduate Student
+    start: September 2024
+    end: June 2028
+    responsibilities:
+    - Member of SYSU Student Cluster Competition Team (https://scc.sysu.tech/)
+    - Audited the group meetings of the MLSysU research group (https://github.com/MLSysU)

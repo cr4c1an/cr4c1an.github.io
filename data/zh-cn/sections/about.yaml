@@ -12,7 +12,7 @@ summary: '你好！我是杨淏翔。我热爱技术与创新，也对人文社�
 socialLinks:
 - name: Email
   icon: "fas fa-envelope"
-  url: "mailto:yanghx36@mail2.sysu.edu.cn"
+  url: "mailto:printf(\"yanghx36%cmail2.sysu.edu.cn\", '@' ); "
 
 - name: Github
   icon: "fab fa-github"

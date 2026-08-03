@@ -3,7 +3,7 @@ nickname: "cr4c1an"
 greeting: "Hi, I am"
 image: "images/author/avatar.jpg"
 contactInfo:
-  email: "yanghx36@mail2.sysu.edu.cn"
+  email: "printf(\"yanghx36%cmail2.sysu.edu.cn\", '@' ); "
   github: cr4c1an
 
 summary:
